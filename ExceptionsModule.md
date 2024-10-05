@@ -1,4 +1,3 @@
-# ExceptionsModule
 The `ExceptionsModule` provides global exception handling for both HTTP and GraphQL contexts in a NestJS application. 
 It can be customized to perform additional operations before and after transforming exceptions. Here’s a step-by-step guide on how to use and customize the module:
 
