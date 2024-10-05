@@ -77,7 +77,7 @@ Returns the URL where the application is running. This is useful for logging, se
 console.log(`Application URL: ${GlobalApplication.appUrl()}`)
 ```
 
-### GlobalApplication.appDir(): string
+### `GlobalApplication.appDir(): string`
 
 Returns the directory name where the application is running. This can be useful for context logging or file management within the app.
 
@@ -87,10 +87,12 @@ console.log(`App Directory: ${GlobalApplication.appDir()}`)
 
 ## CORS Configuration
 
-The GlobalApplication class provides flexible support for enabling CORS (Cross-Origin Resource Sharing). You can choose from three configurations:
+The `GlobalApplication` class provides flexible support for enabling CORS (Cross-Origin Resource Sharing). 
+
+You can choose from three configurations:
 
 #### Enable CORS with Default Settings:
-By passing true to the cors option, CORS will be enabled with default settings (credentials: true, origin: '*').
+By passing true to the cors option, CORS will be enabled with default settings `{ credentials: true, origin: '*' }`.
 
 ```
 options: {
