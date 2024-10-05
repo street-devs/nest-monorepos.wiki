@@ -1,4 +1,6 @@
-The `GlobalApplication` class is a helper utility that streamlines the bootstrapping process of a NestJS application. It provides a structured way to initialize and manage the application lifecycle, handle CORS options, and run pre/post startup hooks. This class ensures that the application is bootstrapped only once and provides easy access to the app instance, URL, and directory information throughout its lifecycle.
+The `GlobalApplication` class is a helper utility that streamlines the bootstrapping process of a NestJS application. 
+It provides a structured way to initialize and manage the application lifecycle, handle CORS options, and run pre/post startup hooks. 
+This class ensures that the application is bootstrapped only once and provides easy access to the app instance, URL, and directory information throughout its lifecycle.
 
 ## Key Features
 - Bootstrap Once: Prevents multiple bootstrapping of the application, ensuring it runs only once.
