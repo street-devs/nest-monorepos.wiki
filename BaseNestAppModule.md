@@ -1,4 +1,4 @@
-The BaseNestAppModule is a customizable and modular utility for integrating advanced logging, request tracing, and API response transformations into your NestJS application. This module leverages the powerful logging capabilities of `nestjs-pino` and includes a set of interceptors and services designed to enhance observability, structured logging, and monitoring.
+The `BaseNestAppModule` is a customizable and modular utility for integrating advanced logging, request tracing, and API response transformations into your NestJS application. This module leverages the powerful logging capabilities of `nestjs-pino` and includes a set of interceptors and services designed to enhance observability, structured logging, and monitoring.
 
 ## Key Features
 
