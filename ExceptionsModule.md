@@ -7,7 +7,7 @@ To use the `ExceptionsModule`, import it in your application’s root module or 
 
 ```typescript
 import { Module } from '@nestjs/common';
-import { ExceptionsModule } from './exceptions.module';
+import { ExceptionsModule } from '@lib/nest-app';
 
 @Module({
   imports: [
@@ -34,7 +34,7 @@ Available Options:
 
 ```typescript
 import { Module } from '@nestjs/common';
-import { ExceptionsModule } from './exceptions.module';
+import { ExceptionsModule } from '@lib/nest-app';
 
 @Module({
   imports: [
