@@ -42,14 +42,15 @@ bootstrap()
 
 ### Configuration Options for Bootstrapping
 
-The bootstrap method accepts an object of type IBootstrapAppOptions. Below is a detailed explanation of the available configuration options:
+The bootstrap method accepts an object of type `IBootstrapAppOptions`. Below is a detailed explanation of the available configuration options:
 
-Parameter	Type	Description
-appDirName	string	The directory name of the application (useful for logging and context).
-initApp	() => Promise<T>	A function that initializes the NestJS application and returns the application instance.
-onBeforeStartApp	(application: T) => Promise<void>	Optional hook to execute custom logic before the application starts (e.g., initializing services).
-onAfterStartedApp	(application: T, appUri: string) => Promise<void>	Optional hook to execute logic after the application has started (e.g., logging the app URL).
-options	`{ cors?: CorsOptions}`	CorsOptionsDelegate
+| Parameter         | Type                                                | Description                                                                                        |
+|-------------------|-----------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| appDirName        | `string`                                            | The directory name of the application (useful for logging and context).                            |
+| initApp           | `() => Promise<T>`                                  | A function that initializes the NestJS application and returns the application instance.           |
+| onBeforeStartApp  | `(application: T) => Promise<void>`                 | Optional hook to execute custom logic before the application starts (e.g., initializing services). |
+| onAfterStartedApp | `(application: T, appUri: string) => Promise<void>` | Optional hook to execute logic after the application has started (e.g., logging the app URL).      |
+| options           | `{ cors?: CorsOptions }`                            | CorsOptionsDelegate                                                                                |
 
 ## Static Methods
 
