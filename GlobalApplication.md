@@ -85,25 +85,29 @@ console.log(`App Directory: ${GlobalApplication.appDir()}`)
 
 The GlobalApplication class provides flexible support for enabling CORS (Cross-Origin Resource Sharing). You can choose from three configurations:
 
-	1.	Enable CORS with Default Settings:
+#### Enable CORS with Default Settings:
 By passing true to the cors option, CORS will be enabled with default settings (credentials: true, origin: '*').
 
+```
 options: {
   cors: true,  // Enable CORS with default settings
 }
+```
 
 
-	2.	Disable CORS:
+#### Disable CORS:
 Set cors to false to disable CORS.
 
+```
 options: {
   cors: false,  // Disable CORS
 }
+```
 
-
-	3.	Custom CORS Settings:
+#### Custom CORS Settings:
 Provide custom CORS options such as allowed origins, methods, and credentials.
 
+```
 options: {
   cors: {
     origin: 'https://example.com',
@@ -111,42 +115,4 @@ options: {
     credentials: true,
   },
 }
-
-
-
-Error Handling
-
-If you attempt to bootstrap the application more than once, the class throws an InternalServerErrorException with the message: "App already bootstrapped". This ensures the application is initialized only once during its lifecycle.
-
-### Example Application with Bootstrap
-
-Here’s an example that uses all hooks and settings:
-
-```typescript
-import { GlobalApplication } from '@lib/nest-app'
-
-async function bootstrap() {
-  await GlobalApplication.bootstrap({
-    appDirName: __dirname,
-    initApp: async () => {
-      const app = await NestFactory.create(AppModule)
-      return app
-    },
-    onBeforeStartApp: async (app) => {
-      // Perform any service initialization here
-      console.log('App is about to start...')
-    },
-    onAfterStartedApp: async (app, appUri) => {
-      console.log(`App started successfully at ${appUri}`)
-    },
-    options: {
-      cors: {
-        origin: ['https://example.com'],
-        credentials: true,
-      },
-    },
-  })
-}
-
-bootstrap()
 ```
