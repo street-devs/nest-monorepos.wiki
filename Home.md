@@ -8,24 +8,34 @@ $ npm install
 
 ```bash
 # development
-$ pnpm run start cms
+$ npm run start cms
 
 # watch mode
-$ pnpm run start:dev cms
+$ npm run start:dev cms
 
 # production mode
-$ pnpm run start:prod cms
+$ npm run start:prod cms
 ```
 
 ## Run tests
 
 ```bash
 # unit tests
-$ pnpm run test
+$ npm run test
 
 # e2e tests
-$ pnpm run test:e2e
+$ npm run test:e2e
 
 # test coverage
-$ pnpm run test:cov
+$ npm run test:cov
+```
+
+## Generate new modules
+
+```bash
+# Generate new application
+$ nest generate app your-app-name
+
+# Generate new library
+$ nest generate library your-library-name
 ```
