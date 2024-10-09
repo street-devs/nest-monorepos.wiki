@@ -5,6 +5,7 @@
 
 ## Dependencies
 - [nestjs-form-data](https://www.npmjs.com/package/nestjs-form-data): a NestJS middleware for handling `multipart/form-data`, which is primarily used for uploading files.
+- [nestjs-pino](https://www.npmjs.com/package/nestjs-pino): Platform agnostic logger for NestJS based on Pino with REQUEST CONTEXT IN EVERY LOG.
 
 ## Project setup
 
