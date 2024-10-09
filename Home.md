@@ -1,3 +1,6 @@
+# Relevant modules
+- Exceptions handler:
+
 ## Project setup
 
 ```bash
