@@ -1,5 +1,7 @@
-# Relevant modules
-- Exceptions handler:
+## Relevant modules
+- [ExceptionsModule](https://github.com/street-devs/nest-monorepos/wiki/ExceptionsModule)
+- [GlobalApplication](https://github.com/street-devs/nest-monorepos/wiki/GlobalApplication)
+- [BaseNestAppModule](https://github.com/street-devs/nest-monorepos/wiki/BaseNestAppModule)
 
 ## Project setup
 
