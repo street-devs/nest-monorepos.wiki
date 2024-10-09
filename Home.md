@@ -1,7 +1,7 @@
 ## Relevant modules
-- [ExceptionsModule](https://github.com/street-devs/nest-monorepos/wiki/ExceptionsModule)
-- [GlobalApplication](https://github.com/street-devs/nest-monorepos/wiki/GlobalApplication)
-- [BaseNestAppModule](https://github.com/street-devs/nest-monorepos/wiki/BaseNestAppModule)
+- [ExceptionsModule](https://github.com/street-devs/nest-monorepos/wiki/ExceptionsModule): offers global exception handling for HTTP and GraphQL contexts in a NestJS application. It allows for customization to execute additional operations before and after exception transformations. Here’s a quick guide on how to use and tailor the module to your needs.
+- [GlobalApplication](https://github.com/street-devs/nest-monorepos/wiki/GlobalApplication): a utility that simplifies the bootstrapping of a NestJS application. It offers a structured approach to initializing and managing the application’s lifecycle, including handling CORS options and executing pre/post startup hooks. This class ensures the app is bootstrapped only once and provides easy access to the app instance, URL, and directory details throughout its lifecycle.
+- [BaseNestAppModule](https://github.com/street-devs/nest-monorepos/wiki/BaseNestAppModule): a flexible, modular utility that integrates advanced logging, request tracing, and API response transformations into your NestJS application. It utilizes `nestjs-pino` for powerful logging and includes interceptors and services to improve observability, structured logging, and monitoring.
 
 ## Project setup
 
